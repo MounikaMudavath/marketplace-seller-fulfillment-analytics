@@ -1,0 +1,4 @@
+data/olist_*.csv
+__pycache__/
+*.pyc
+.env
